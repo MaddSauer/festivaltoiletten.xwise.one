@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Toilettenwagen mieten – Festival, Kirmes & Events</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Toilettenwagen für Kirmes, Festival, Firmenfeier, Baustelle und Privatparty mieten. Saubere, moderne WCs mit oder ohne Reinigungsservice. Jetzt anfragen.">
+  <style>
+    :root {
+      --primary: #0f73c9;
+      --primary-soft: #e4f0fb;
+      --accent: #ffc94a;
+      --bg: #f5f5f7;
+      --text: #222;
+      --muted: #666;
+      --card: #ffffff;
+      --shadow: 0 10px 24px rgba(0,0,0,0.06);
+      --radius-lg: 16px;
+      --radius-md: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    header {
+      background: linear-gradient(140deg, #0856a8, #12a0d4);
+      color: #fff;
+      padding: 32px 16px 72px;
+      text-align: center;
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0 0 12px;
+      font-size: 2.2rem;
+      letter-spacing: 0.02em;
+    }
+
+    header p {
+      margin: 0 0 20px;
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #222;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      font-size: 0.98rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .trust-row {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 960px;
+      margin: -40px auto 40px;
+      padding: 0 16px;
+    }
+
+    section {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    section h2 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 1.5rem;
+    }
+
+    section p {
+      margin-top: 0;
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin-top: 8px;
+      margin-bottom: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    .grid-3,
+    .grid-2 {
+      display: grid;
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card-soft {
+      background: var(--primary-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 12px;
+      font-size: 0.95rem;
+    }
+
+    .card-soft span {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .pill {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #eef2f7;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    /* Reservierungsformular */
+
+    #reservierung h2 {
+      margin-bottom: 4px;
+    }
+
+    .reservation-subline {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    form {
+      margin-top: 4px;
+    }
+
+    .reservation-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px 20px;
+    }
+
+    .reservation-form .full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid #ccd2dd;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      background: #fff;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px rgba(15,115,201,0.25);
+    }
+
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .faq-item {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .faq-item strong {
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .cta-bottom {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 0.95rem;
+    }
+
+    .cta-bottom p {
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding: 18px 10px 28px;
+    }
+
+    @media (max-width: 680px) {
+      header {
+        padding: 26px 14px 52px;
+      }
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .reservation-form {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <h1>Dein Fest. Unsere Wägen. Läuft.</h1>
+    <p>Moderne Toilettenwagen für Kirmes, Festival, Baustelle und Privatfeier – damit dein Event professionell wirkt, bis zur letzten Spülung.</p>
+    <a href="#reservierung" class="btn-primary">Jetzt Toilettenwagen anfragen</a>
+    <div class="trust-row">
+      ✔ Für Feste, Märkte, Baustellen & Firmen-Events · ✔ Flexible Mietzeiträume · ✔ Mit oder ohne Reinigungsteam
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Was wir machen -->
+  <section>
+    <h2>Toilettenwagen, die zu deinem Event passen.</h2>
+    <p class="tagline">Sauber, durchdacht und so unauffällig, wie Sanitär nur sein kann.</p>
+    <p>
+      Wir vermieten voll ausgestattete Toilettenwagen für Veranstaltungen jeder Größe.
+      Du bekommst saubere, funktionale WCs – wir kümmern uns um den Rest.
+    </p>
+    <ul>
+      <li><strong>Moderne WCs</strong> mit Spülung und Handwaschbecken</li>
+      <li><strong>Getrennte Bereiche</strong> für Damen und Herren</li>
+      <li><strong>Optionaler Reinigungsservice</strong> während der Veranstaltung</li>
+    </ul>
+  </section>
+
+  <!-- Für welche Anlässe -->
+  <section>
+    <h2>Ideal für alles, wo viele Menschen feiern.</h2>
+    <p>Immer dann, wenn mehr Leute kommen, als dein Hausbad verkraftet.</p>
+    <div class="pill-row">
+      <div class="pill">Kirmes & Volksfeste</div>
+      <div class="pill">Stadt- & Vereinsfeste</div>
+      <div class="pill">Festivals & Open-Air</div>
+      <div class="pill">Firmenfeiern & Jubiläen</div>
+      <div class="pill">Hochzeiten & Privatpartys</div>
+      <div class="pill">Baustellen & Langzeit-Einsätze</div>
+    </div>
+  </section>
+
+  <!-- Ablauf -->
+  <section>
+    <h2>In 3 Schritten zum passenden Toilettenwagen.</h2>
+    <div class="grid-3">
+      <div class="card-soft">
+        <span>1. Daten schicken</span>
+        Datum, Ort, Art des Events und geschätzte Gästezahl – mehr brauchen wir am Anfang nicht.
+      </div>
+      <div class="card-soft">
+        <span>2. Empfehlung erhalten</span>
+        Wir schlagen dir Wagen-Größe und Extras vor – klar, verständlich, ohne Sanitär-Fachchinesisch.
+      </div>
+      <div class="card-soft">
+        <span>3. Angebot bestätigen</span>
+        Du prüfst das Angebot, sagst „Ja“ – wir liefern, stellen auf und holen wieder ab.
+      </div>
+    </div>
+    <p style="margin-top:18px;">
+      <a href="#reservierung" class="btn-primary">Jetzt unverbindlich anfragen</a>
+    </p>
+  </section>
+
+  <!-- Reservierung -->
+  <section id="reservierung">
+    <h2>Reserviere deinen Toilettenwagen jetzt.</h2>
+    <p class="reservation-subline">
+      Formular ausfüllen, wir prüfen die Verfügbarkeit und melden uns mit einem konkreten Angebot.
+    </p>
+
+    <form class="reservation-form" action="#" method="post">
+      <div class="full">
+        <label for="event-type">Veranstaltungstyp</label>
+        <select id="event-type" name="event_type" required>
+          <option value="">Bitte auswählen …</option>
+          <option>Festival</option>
+          <option>Kirmes / Volksfest</option>
+          <option>Stadt- oder Vereinsfest</option>
+          <option>Firmenfeier</option>
+          <option>Hochzeit / Privatparty</option>
+          <option>Baustelle</option>
+          <option>Sonstiges</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="date-from">Datum von</label>
+        <input type="date" id="date-from" name="date_from" required>
+      </div>
+
+      <div>
+        <label for="date-to">Datum bis</label>
+        <input type="date" id="date-to" name="date_to" required>
+      </div>
+
+      <div class="full">
+        <label for="location">Veranstaltungsort (PLZ, Ort, Adresse)</label>
+        <input type="text" id="location" name="location" placeholder="z.B. 74211 Musterstadt, Festwiese 1" required>
+      </div>
+
+      <div>
+        <label for="guests">Gästezahl (ca.)</label>
+        <input type="number" id="guests" name="guests" min="1" placeholder="z.B. 250" required>
+      </div>
+
+      <div>
+        <label for="service">Gewünschter Service</label>
+        <select id="service" name="service">
+          <option>Nur Wagen</option>
+          <option>Wagen + Reinigung</option>
+          <option>Bitte beraten</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="name">Name / Firma</label>
+        <input type="text" id="name" name="name" placeholder="Dein Name oder Firmenname" required>
+      </div>
+
+      <div>
+        <label for="email">E-Mail</label>
+        <input type="email" id="email" name="email" placeholder="deine@mail.de" required>
+      </div>
+
+      <div class="full">
+        <label for="phone">Telefon</label>
+        <input type="tel" id="phone" name="phone" placeholder="für kurze Rückfragen">
+      </div>
+
+      <div class="full">
+        <label for="details">Notizen / Besonderheiten</label>
+        <textarea id="details" name="details" placeholder="Zufahrt, Strom-/Wasseranschlüsse, Untergrund, Zeiten für Anlieferung …"></textarea>
+      </div>
+
+      <div class="full">
+        <button type="submit" class="btn-primary">Verbindliche Anfrage senden</button>
+      </div>
+    </form>
+
+    <div class="form-note">
+      Du gehst hier noch keinen Vertrag ein. Erst unser Angebot, dann deine Entscheidung.
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <h2>Häufige Fragen – kurz beantwortet.</h2>
+
+    <div class="grid-2">
+      <div class="faq-item">
+        <strong>Brauche ich Strom und Wasser?</strong>
+        In den meisten Fällen ja. Je nach Wagentyp reicht ein normaler Stromanschluss, Wasser meist über Standardanschluss.
+        Die Details klären wir im Angebot.
+      </div>
+
+      <div class="faq-item">
+        <strong>Liefern und holen ihr den Wagen?</strong>
+        Ja. Wir liefern, stellen den Toilettenwagen auf dem Gelände auf und holen ihn nach deinem Event wieder ab.
+      </div>
+
+      <div class="faq-item">
+        <strong>Reinigt ihr während des Events?</strong>
+        Auf Wunsch ja – besonders sinnvoll bei mehrtägigen Veranstaltungen oder vielen Gästen.
+      </div>
+
+      <div class="faq-item">
+        <strong>Wie früh sollte ich reservieren?</strong>
+        Gerade in der Festsaison sind gute Wägen früh ausgebucht. Je früher du reservierst, desto entspannter kannst du planen.
+      </div>
+    </div>
+
+    <div class="cta-bottom">
+      <p>Mach dein Event stark – auch in den stillen Momenten.</p>
+      <a href="#reservierung" class="btn-primary">Jetzt Toilettenwagen sichern</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © <!-- Jahr eintragen --> Toilettenwagen-Vermietung – Alle Rechte vorbehalten.
+</footer>
+
+</body>
+</html>
